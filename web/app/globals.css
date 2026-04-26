@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf3e7;
+  --foreground: #2a1218;
+  --maroon: #6b1e2c;
+  --maroon-dark: #4a1420;
+  --gold: #d4af37;
+  --beige: #faf3e7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-maroon-950: #3d1018;
+  --color-maroon-900: #4a1420;
+  --color-maroon-800: #5c1828;
+  --color-maroon-700: #6b1e2c;
+  --color-maroon: #6b1e2c;
+  --color-gold-300: #e8c76a;
+  --color-gold-400: #deb84f;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b8922e;
+  --color-beige: #faf3e7;
+  --color-beige-muted: #f0e6d8;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-playfair), ui-serif, Georgia, "Times New Roman",
+    serif;
+  --font-brand: var(--font-dancing), "Segoe Script", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: radial-gradient(
+      ellipse 120% 80% at 50% -20%,
+      color-mix(in srgb, #d4af37 18%, transparent),
+      transparent
+    ),
+    var(--beige);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: color-mix(in srgb, #6b1e2c 22%, transparent);
+  color: var(--foreground);
+}
